@@ -1,0 +1,147 @@
+.section {
+  padding: 5rem 0;
+  background: #f7fafc;
+}
+
+.sectionTitle {
+  font-size: 2.5rem;
+  font-weight: 600;
+  margin-bottom: 2rem;
+  color: #2d3748;
+  position: relative;
+  display: inline-block;
+}
+
+.sectionTitle::after {
+  content: '';
+  position: absolute;
+  bottom: -10px;
+  left: 0;
+  width: 50px;
+  height: 4px;
+  background: #4299e1;
+  border-radius: 2px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 3rem;
+}
+
+@media (min-width: 768px) {
+  .grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.subtitle {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 2rem;
+  color: #2d3748;
+}
+
+.skillsContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.skillItem {
+  width: 100%;
+}
+
+.skillInfo {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 0.5rem;
+}
+
+.skillName {
+  font-weight: 500;
+  color: #2d3748;
+}
+
+.skillPercent {
+  color: #718096;
+}
+
+.skillBar {
+  width: 100%;
+  height: 8px;
+  background: #e2e8f0;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.skillProgress {
+  height: 100%;
+  background: #4299e1;
+  border-radius: 4px;
+}
+
+.professionalGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+@media (min-width: 640px) {
+  .professionalGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.professionalCard {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 0.5rem;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.cardIcon {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: #4299e1;
+}
+
+.cardTitle {
+  font-size: 1.125rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  color: #2d3748;
+}
+
+.cardText {
+  color: #4a5568;
+  line-height: 1.5;
+}
+
+/* Dark Mode Styles */
+.dark .section {
+  background: #1a202c;
+}
+
+.dark .sectionTitle,
+.dark .subtitle,
+.dark .skillName,
+.dark .cardTitle {
+  color: #e2e8f0;
+}
+
+.dark .skillPercent {
+  color: #a0aec0;
+}
+
+.dark .skillBar {
+  background: #2d3748;
+}
+
+.dark .professionalCard {
+  background: #2d3748;
+}
+
+.dark .cardText {
+  color: #cbd5e0;
+}
